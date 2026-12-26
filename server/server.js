@@ -23,7 +23,7 @@ const dishes = JSON.parse(
   fs.readFileSync(path.join(__dirname, "dishes.json"), "utf8")
 );
 
-const usersFile = path.join(__dirname, "users.json");
+const usersFile = path.join("/tmp", "twiggy-genie-users.json");
 
 if (!fs.existsSync(usersFile)) {
   fs.writeFileSync(usersFile, "[]");

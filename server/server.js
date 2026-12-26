@@ -11,7 +11,7 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-const PORT = 5000;
+const PORT = process.env.PORT || 5000;
 const JWT_SECRET = process.env.JWT_SECRET || "twiggy-genie-dev-secret";
 
 const restaurants = JSON.parse(
@@ -518,6 +518,3 @@ app.listen(PORT, () => {
   console.log(`Twiggy Genie API running on port ${PORT}`);
 });
 
-app.listen(PORT, () => {
-  console.log(`Twiggy Genie API running on port ${PORT}`);
-});

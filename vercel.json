@@ -1,4 +1,3 @@
-
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "services": {
@@ -6,7 +5,8 @@
       "root": "client/"
     },
     "backend": {
-      "root": "server/"
+      "root": "server/",
+      "entrypoint": "server.js"
     }
   },
   "rewrites": [

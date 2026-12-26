@@ -109,6 +109,30 @@ The Express server can serve the production frontend from `client/dist`.
 - Improved order management.
 - Production deployment.
 
+## Live Deployment
+
+Live Application: https://twiggy-genie-vercel-ivory.vercel.app/
+
+## Deployment Notes
+
+The application is deployed on Vercel. User data is currently stored temporarily in the serverless environment and is not guaranteed to persist after restarts.
+
+## Test Instructions
+
+Create a new account using the Register option, then log in to explore the application.
+
+## AI Usage Log
+
+AI tools were used for debugging, code assistance, documentation, and deployment troubleshooting.
+
+## Feature Status
+
+- Restaurant discovery: Implemented
+- Menu browsing and dietary filtering: Implemented
+- Cart management: Implemented
+- Order placement and tracking: Implemented
+- Order cancellation: Implemented
+
 ## Author
 
 Kiran Kumari

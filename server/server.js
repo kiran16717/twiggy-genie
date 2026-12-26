@@ -10,6 +10,7 @@ const app = express();
 
 app.use(cors());
 app.use(express.json());
+app.use(express.static(path.join(__dirname, "../client/dist")));
 
 const PORT = process.env.PORT || 5000;
 const JWT_SECRET = process.env.JWT_SECRET || "twiggy-genie-dev-secret";
@@ -46,7 +47,7 @@ function createToken(user) {
 
 // Home
 app.get("/", (req, res) => {
-  res.json({ message: "Twiggy Genie API is running!" });
+  res.sendFile(path.join(__dirname, "../client/dist/index.html"));
 });
 
 // Restaurant list
